@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://greenlanefunding.com/sitemap.xml
+
+# Disallow admin or sensitive areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow important pages
+Allow: /
+Allow: /services
+Allow: /about
+Allow: /partners
+Allow: /contact
+Allow: /calculate-offer
+Allow: /syndicate
